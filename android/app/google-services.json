@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904040031252",
+    "project_id": "igwedeliverymobile",
+    "storage_bucket": "igwedeliverymobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904040031252:android:741bf3cd5159032b743301",
+        "android_client_info": {
+          "package_name": "com.example.igwe_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAID3mKA-eSYHHsatyHDnKjqMpiuNFix10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
